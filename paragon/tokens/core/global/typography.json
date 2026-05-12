@@ -27,71 +27,71 @@
           "base": {
             "source": "$h1-font-size",
             "$value": "2.5rem",
-            "$description": "Base font size of heading level 1 — Hyper Academy."
+            "$description": "Base font size of heading level 1 — matches pre-brand MFE."
           },
           "mobile": {
             "source": "$h1-mobile-font-size",
-            "$value": "1.75rem",
+            "$value": "2.25rem",
             "$description": "Mobile font size of heading level 1."
           }
         },
         "h2": {
           "base": {
             "source": "$h2-font-size",
-            "$value": "1.875rem",
-            "$description": "Font size of heading level 2 — Hyper Academy."
+            "$value": "2rem",
+            "$description": "Font size of heading level 2 — matches pre-brand MFE."
           },
           "mobile": {
             "source": "$h2-mobile-font-size",
-            "$value": "1.5rem",
+            "$value": "1.75rem",
             "$description": "Mobile font size of heading level 2."
           }
         },
         "h3": {
           "base": {
             "source": "$h3-font-size",
-            "$value": "1.75rem",
-            "$description": "Font size of heading level 3."
+            "$value": "1.375rem",
+            "$description": "Font size of heading level 3 — matches pre-brand MFE."
           },
           "mobile": {
             "source": "$h3-mobile-font-size",
-            "$value": "1.5rem",
+            "$value": "1.25rem",
             "$description": "Mobile font size of heading level 3."
           }
         },
         "h4": {
           "base": {
             "source": "$h4-font-size",
-            "$value": "1.5rem",
-            "$description": "Font size of heading level 4."
+            "$value": "1.125rem",
+            "$description": "Font size of heading level 4 — matches pre-brand MFE."
           },
           "mobile": {
             "source": "$h4-mobile-font-size",
-            "$value": "1.375rem",
+            "$value": "1rem",
             "$description": "Mobile font size of heading level 4."
           }
         },
         "h5": {
           "base": {
             "source": "$h5-font-size",
-            "$value": "1.25rem",
-            "$description": "Font size of heading level 5."
+            "$value": "0.875rem",
+            "$description": "Font size of heading level 5 — matches pre-brand MFE."
           },
           "mobile": {
             "source": "$h5-mobile-font-size",
-            "$value": "1.25rem",
+            "$value": "0.875rem",
             "$description": "Mobile font size of heading level 5."
           }
         },
         "h6": {
           "base": {
             "source": "$h6-font-size",
-            "$value": "1.125rem",
-            "$description": "Font size of heading level 6."
+            "$value": "0.75rem",
+            "$description": "Font size of heading level 6 — matches pre-brand MFE."
           },
           "mobile": {
             "source": "$h6-mobile-font-size",
-            "$value": "1.125rem",
+            "$value": "0.75rem",
             "$description": "Mobile font size of heading level 6."
           }
         },
