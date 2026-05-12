@@ -337,10 +337,10 @@
   --pgn-typography-font-size-sm: 87.5%; /** Small font size. */
   --pgn-typography-font-size-xs: 75%; /** X-small font size. */
   --pgn-typography-font-size-micro: 0.688rem; /** Micro utils text font size. */
-  --pgn-typography-font-size-h1-base: 3rem; /** Base font size of heading level 1. */
-  --pgn-typography-font-size-h1-mobile: 1.875rem; /** Mobile font size of heading level 1. */
-  --pgn-typography-font-size-h2-base: 2.25rem; /** Font size of heading level 2. */
-  --pgn-typography-font-size-h2-mobile: 1.75rem; /** Mobile font size of heading level 2. */
+  --pgn-typography-font-size-h1-base: 2.5rem; /** Base font size of heading level 1 — Hyper Academy. */
+  --pgn-typography-font-size-h1-mobile: 1.75rem; /** Mobile font size of heading level 1. */
+  --pgn-typography-font-size-h2-base: 1.875rem; /** Font size of heading level 2 — Hyper Academy. */
+  --pgn-typography-font-size-h2-mobile: 1.5rem; /** Mobile font size of heading level 2. */
   --pgn-typography-font-size-h3-base: 1.75rem; /** Font size of heading level 3. */
   --pgn-typography-font-size-h3-mobile: 1.5rem; /** Mobile font size of heading level 3. */
   --pgn-typography-font-size-h4-base: 1.5rem; /** Font size of heading level 4. */

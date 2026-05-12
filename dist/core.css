@@ -338,10 +338,10 @@
   --pgn-typography-font-size-sm: 87.5%;
   --pgn-typography-font-size-xs: 75%;
   --pgn-typography-font-size-micro: 0.688rem;
-  --pgn-typography-font-size-h1-base: 3rem;
-  --pgn-typography-font-size-h1-mobile: 1.875rem;
-  --pgn-typography-font-size-h2-base: 2.25rem;
-  --pgn-typography-font-size-h2-mobile: 1.75rem;
+  --pgn-typography-font-size-h1-base: 2.5rem;
+  --pgn-typography-font-size-h1-mobile: 1.75rem;
+  --pgn-typography-font-size-h2-base: 1.875rem;
+  --pgn-typography-font-size-h2-mobile: 1.5rem;
   --pgn-typography-font-size-h3-base: 1.75rem;
   --pgn-typography-font-size-h3-mobile: 1.5rem;
   --pgn-typography-font-size-h4-base: 1.5rem;

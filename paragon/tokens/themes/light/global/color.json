@@ -3,14 +3,14 @@
     "$type": "color",
     "primary": {
       "base": {
-        "$value": "#A4C63A",
-        "$description": "Hyper Academy Yellow Green — primary action color."
+        "$value": "#0778C8",
+        "$description": "Hyper Academy Lochmara blue — primary action color (buttons, focus rings, links)."
       }
     },
     "brand": {
       "base": {
         "$value": "#A4C63A",
-        "$description": "Hyper Academy Yellow Green — brand/logo accent. Mirrors primary."
+        "$description": "Hyper Academy Yellow Green — brand identity (logos, brand-emphasis components)."
       }
     },
     "success": {

@@ -26,24 +26,24 @@
         "h1": {
           "base": {
             "source": "$h1-font-size",
-            "$value": "3rem",
-            "$description": "Base font size of heading level 1."
+            "$value": "2.5rem",
+            "$description": "Base font size of heading level 1 — Hyper Academy."
           },
           "mobile": {
             "source": "$h1-mobile-font-size",
-            "$value": "1.875rem",
+            "$value": "1.75rem",
             "$description": "Mobile font size of heading level 1."
           }
         },
         "h2": {
           "base": {
             "source": "$h2-font-size",
-            "$value": "2.25rem",
-            "$description": "Font size of heading level 2."
+            "$value": "1.875rem",
+            "$description": "Font size of heading level 2 — Hyper Academy."
           },
           "mobile": {
             "source": "$h2-mobile-font-size",
-            "$value": "1.75rem",
+            "$value": "1.5rem",
             "$description": "Mobile font size of heading level 2."
           }
         },
