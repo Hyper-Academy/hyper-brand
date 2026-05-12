@@ -3,8 +3,8 @@
     "$type": "color",
     "primary": {
       "base": {
-        "$value": "#0778C8",
-        "$description": "Hyper Academy Lochmara blue — primary action color (buttons, focus rings, links)."
+        "$value": "#509310",
+        "$description": "Hyper Academy Basil Green — primary action color (buttons, focus rings, links). Shares hue with success; client preference is green-led brand."
       }
     },
     "brand": {
