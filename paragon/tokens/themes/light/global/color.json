@@ -1,0 +1,63 @@
+{
+  "color": {
+    "$type": "color",
+    "primary": {
+      "base": {
+        "$value": "#A4C63A",
+        "$description": "Hyper Academy Yellow Green — primary action color."
+      }
+    },
+    "brand": {
+      "base": {
+        "$value": "#A4C63A",
+        "$description": "Hyper Academy Yellow Green — brand/logo accent. Mirrors primary."
+      }
+    },
+    "success": {
+      "base": {
+        "$value": "#509310",
+        "$description": "Hyper Academy Basil Green — success states."
+      }
+    },
+    "info": {
+      "base": {
+        "$value": "#0778C8",
+        "$description": "Hyper Academy Lochmara — informational states."
+      }
+    },
+    "warning": {
+      "base": {
+        "$value": "#EA9010",
+        "$description": "Hyper Academy Rich Orange — warning states."
+      }
+    },
+    "danger": {
+      "base": {
+        "$value": "#E94F37",
+        "$description": "Hyper Academy Cinnabar — error/danger states."
+      }
+    },
+    "light": {
+      "base": {
+        "$value": "#E5ECDB",
+        "$description": "Hyper Academy pale on-brand surface tint."
+      }
+    },
+    "dark": {
+      "base": {
+        "$value": "#231F20",
+        "$description": "Hyper Academy near-black."
+      }
+    },
+    "accent": {
+      "a": {
+        "$value": "#0778C8",
+        "$description": "Accent A — Lochmara blue (links, focus)."
+      },
+      "b": {
+        "$value": "#EA9010",
+        "$description": "Accent B — Rich Orange (badges, callouts)."
+      }
+    }
+  }
+}
